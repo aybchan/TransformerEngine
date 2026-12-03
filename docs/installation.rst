@@ -22,6 +22,9 @@ PyTorch and JAX cuDNN attention require ``nvidia-cudnn-frontend`` version
 used for the build headers. The JAX extension and frontend Python package must
 use matching versions; rebuild the extension after upgrading that package.
 
+The JAX extension also requires SciPy for the NVFP4 randomized Hadamard
+transform. It is installed automatically as a runtime dependency.
+
 If the CUDA Toolkit headers are not available at runtime in a standard
 installation path, e.g. within `CUDA_HOME`, set
 `NVTE_CUDA_INCLUDE_PATH` in the environment.
